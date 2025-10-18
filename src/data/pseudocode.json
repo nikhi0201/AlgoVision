@@ -1,0 +1,32 @@
+{
+  "Bubble Sort": [
+    "for i = 0 to n-1",
+    "  for j = 0 to n-i-1",
+    "    if arr[j] > arr[j+1]",
+    "      swap(arr[j], arr[j+1])"
+  ],
+  "Merge Sort": [
+    "if length <=1 return",
+    "split array in half",
+    "recurse left and right",
+    "merge sorted halves"
+  ],
+  "Quick Sort": [
+    "choose pivot",
+    "partition array",
+    "recurse left and right"
+  ],
+  "BST Insert": [
+    "if root == null, insert here",
+    "if val < node.val go left",
+    "if val >= node.val go right"
+  ],
+  "BFS/DFS": [
+    "Initialize queue/stack with start",
+    "While not empty: pop/shift and visit",
+    "Add unvisited neighbors"
+  ],
+  "default": [
+    "No pseudocode available"
+  ]
+}
